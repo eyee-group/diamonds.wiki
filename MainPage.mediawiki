@@ -1,0 +1,3 @@
+Welcome to the diamonds wiki!
+
+* [[AboutUs]]
